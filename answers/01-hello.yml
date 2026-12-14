@@ -1,0 +1,10 @@
+name: Hello
+
+on: [push, workflow_dispatch]
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello, GitHub Actions!"
+      - run: echo "이번 실행의 이벤트는 ${{ github.event_name }} 입니다."

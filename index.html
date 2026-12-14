@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>연습용 계산기</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1>연습용 계산기</h1>
+    <form id="calc-form">
+      <input name="a" type="text" inputmode="decimal" aria-label="첫 번째 숫자" autocomplete="off">
+      <select name="op" aria-label="연산자">
+        <option value="+">+</option>
+        <option value="-">−</option>
+        <option value="*">×</option>
+        <option value="/">÷</option>
+      </select>
+      <input name="b" type="text" inputmode="decimal" aria-label="두 번째 숫자" autocomplete="off">
+      <button type="submit">계산</button>
+    </form>
+    <output id="result" for="calc-form"></output>
+  </main>
+  <script src="js/calc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

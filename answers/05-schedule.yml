@@ -1,0 +1,13 @@
+name: Schedule
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # UTC 0시 = 한국 시간 오전 9시
+  workflow_dispatch:
+
+jobs:
+  now:
+    runs-on: ubuntu-latest
+    steps:
+      - run: date -u
+      - run: TZ=Asia/Seoul date
